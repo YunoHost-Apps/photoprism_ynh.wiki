@@ -35,4 +35,8 @@ Now it's built, let's run...
 ```
 mv /opt/yunohost/photoprism/build/sbin/gosu /usr/local/sbin/gosu &&     chown root:root /usr/local/sbin/gosu &&     chmod 755 /usr/local/sbin/gosu
 ```
+https://github.com/photoprism/photoprism/issues/418
+
+Apparently I now need to run `make install` before `./bin/photoprism start`
+
 
