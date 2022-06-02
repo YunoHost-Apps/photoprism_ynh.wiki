@@ -18,6 +18,7 @@ Add to the file :
 ```
 export GOPATH=$HOME/work
 export PATH=$PATH:/usr/local/go/bin:$GOPATH/bin
+export GOBIN=$GOPATH/bin
 ```
 Then
 ```
