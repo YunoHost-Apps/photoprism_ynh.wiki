@@ -24,5 +24,4 @@ Then
 source ~/.profile
 ```
 
-Dep is missing, make: *** [Makefile:161: dep-go] Error 1, checking makefile at line 161
 
