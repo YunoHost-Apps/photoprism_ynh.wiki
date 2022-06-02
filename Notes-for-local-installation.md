@@ -3,7 +3,6 @@ https://github.com/photoprism/photoprism/tree/develop/docker
 ```
 git clone https://github.com/photoprism/photoprism.git
 cd photoprism
-mkdir build
 make all install DESTDIR=/opt/photoprism/build
 ```
 
