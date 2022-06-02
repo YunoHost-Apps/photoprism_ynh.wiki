@@ -30,4 +30,9 @@ apt install libc6-dev libssl-dev libxft-dev libhdf5-serial-dev libpng-dev libhei
 ```
 Note : *libzmq3-dev* is throwing an error... 
 
+Now it's built, let's run...
+
+```
+mv /opt/yunohost/photoprism/build/sbin/gosu /usr/local/sbin/gosu &&     chown root:root /usr/local/sbin/gosu &&     chmod 755 /usr/local/sbin/gosu
+```
 
