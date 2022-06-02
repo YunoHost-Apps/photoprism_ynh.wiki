@@ -3,7 +3,8 @@ https://github.com/photoprism/photoprism/tree/develop/docker
 ```
 git clone https://github.com/photoprism/photoprism.git
 cd photoprism
-make all install DESTDIR=/opt/photoprism
+mkdir build
+make all install DESTDIR=/opt/photoprism/build
 ```
 
 Go is missing, installing go
@@ -23,5 +24,10 @@ Then
 ```
 source ~/.profile
 ```
+Installing a few deps (not sure if needed)
+```
+apt install libc6-dev libssl-dev libxft-dev libhdf5-serial-dev libpng-dev libheif-examples librsvg2-bin libx264-dev libx265-dev libnss3 libfreetype6 libfreetype6-dev libfontconfig1 libfontconfig1-dev
+```
+Note : *libzmq3-dev* is throwing an error... 
 
 
